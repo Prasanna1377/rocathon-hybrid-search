@@ -1,0 +1,20 @@
+{
+  "name": "rocathon-hybrid-search",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "seed": "tsx src/scripts/seed.ts",
+    "start": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "openai": "^4.104.0",
+    "pg": "^8.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/pg": "^8.11.6",
+    "tsx": "^4.19.2",
+    "typescript": "^5.8.2"
+  }
+}
