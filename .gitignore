@@ -1,4 +1,14 @@
-node_modules
+# Environment
 .env
-output
-dist
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# OS
+.DS_Store
+
+# Output JSON (optional — include if submitting results)
+# output/

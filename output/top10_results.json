@@ -1,0 +1,285 @@
+[
+  {
+    "username": "plumbing_diy_skip",
+    "bio": "Home plumbing repairs and upgrades that homeowners can tackle themselves. Saving thousands on contractor bills.",
+    "content_style_tags": [
+      "Tools & Hardware",
+      "Home"
+    ],
+    "projected_score": 96.93,
+    "metrics": {
+      "follower_count": 242361,
+      "total_gmv_30d": 183081,
+      "avg_views_30d": 1869676,
+      "engagement_rate": 0.04,
+      "gpm": 12,
+      "demographics": {
+        "major_gender": "MALE",
+        "gender_pct": 88.33,
+        "age_ranges": [
+          "35-44",
+          "45-54"
+        ]
+      }
+    },
+    "scores": {
+      "semantic_score": 0.5789538047171351,
+      "projected_score": 96.93,
+      "final_score": 0.9083167121227108
+    }
+  },
+  {
+    "username": "home_office_setup_pam",
+    "bio": "Ergonomic home office design, productivity setups, and desk organization for remote workers who want to level up.",
+    "content_style_tags": [
+      "Home",
+      "Food & Beverage"
+    ],
+    "projected_score": 83.86,
+    "metrics": {
+      "follower_count": 1777068,
+      "total_gmv_30d": 45459,
+      "avg_views_30d": 1198299,
+      "engagement_rate": 0.05,
+      "gpm": 19,
+      "demographics": {
+        "major_gender": "FEMALE",
+        "gender_pct": 68.05,
+        "age_ranges": [
+          "18-24",
+          "25-34"
+        ]
+      }
+    },
+    "scores": {
+      "semantic_score": 0.6858261628870529,
+      "projected_score": 83.86,
+      "final_score": 0.8766967732991738
+    }
+  },
+  {
+    "username": "apple_insider_cy",
+    "bio": "Apple ecosystem deep dives, iOS tips, and honest opinions on every new Apple product release and software update.",
+    "content_style_tags": [
+      "Phones & Electronics"
+    ],
+    "projected_score": 99.51,
+    "metrics": {
+      "follower_count": 400950,
+      "total_gmv_30d": 130643,
+      "avg_views_30d": 1527348,
+      "engagement_rate": 0.04,
+      "gpm": 36,
+      "demographics": {
+        "major_gender": "FEMALE",
+        "gender_pct": 51.98,
+        "age_ranges": [
+          "18-24",
+          "35-44"
+        ]
+      }
+    },
+    "scores": {
+      "semantic_score": 0.5833453204516892,
+      "projected_score": 99.51,
+      "final_score": 0.8457678942032603
+    }
+  },
+  {
+    "username": "small_space_living_lee",
+    "bio": "Maximizing tiny apartments and studio spaces. Clever storage solutions, multifunctional furniture, and smart layouts.",
+    "content_style_tags": [
+      "Home"
+    ],
+    "projected_score": 90.2,
+    "metrics": {
+      "follower_count": 1854255,
+      "total_gmv_30d": 31445,
+      "avg_views_30d": 321751,
+      "engagement_rate": 0.07,
+      "gpm": 40,
+      "demographics": {
+        "major_gender": "FEMALE",
+        "gender_pct": 92.47,
+        "age_ranges": [
+          "35-44",
+          "45-54",
+          "55+"
+        ]
+      }
+    },
+    "scores": {
+      "semantic_score": 0.6495193193012812,
+      "projected_score": 90.2,
+      "final_score": 0.8275336936855767
+    }
+  },
+  {
+    "username": "mid_century_milo",
+    "bio": "Mid-century modern interior design, vintage furniture hunting, and creating timeless spaces with retro flair.",
+    "content_style_tags": [
+      "Home",
+      "Tools & Hardware"
+    ],
+    "projected_score": 82.97,
+    "metrics": {
+      "follower_count": 1707456,
+      "total_gmv_30d": 23644,
+      "avg_views_30d": 855938,
+      "engagement_rate": 0.09,
+      "gpm": 23,
+      "demographics": {
+        "major_gender": "FEMALE",
+        "gender_pct": 76.68,
+        "age_ranges": [
+          "25-34",
+          "35-44"
+        ]
+      }
+    },
+    "scores": {
+      "semantic_score": 0.594189534520699,
+      "projected_score": 82.97,
+      "final_score": 0.7532227905343145
+    }
+  },
+  {
+    "username": "electrical_safe_pat",
+    "bio": "Basic home electrical projects, outlet replacement guides, and smart home wiring tutorials done safely and legally.",
+    "content_style_tags": [
+      "Tools & Hardware"
+    ],
+    "projected_score": 80.69,
+    "metrics": {
+      "follower_count": 1254844,
+      "total_gmv_30d": 52281,
+      "avg_views_30d": 1307968,
+      "engagement_rate": 0.11,
+      "gpm": 19,
+      "demographics": {
+        "major_gender": "MALE",
+        "gender_pct": 87.56,
+        "age_ranges": [
+          "18-24",
+          "25-34"
+        ]
+      }
+    },
+    "scores": {
+      "semantic_score": 0.6953955547068054,
+      "projected_score": 80.69,
+      "final_score": 0.7474154996180624
+    }
+  },
+  {
+    "username": "mechanical_keys_jax",
+    "bio": "Mechanical keyboard reviews, switch comparisons, and custom keyboard builds for the typist and gaming community.",
+    "content_style_tags": [
+      "Computer & Office Equipment"
+    ],
+    "projected_score": 85.66,
+    "metrics": {
+      "follower_count": 1749883,
+      "total_gmv_30d": 25160,
+      "avg_views_30d": 1083832,
+      "engagement_rate": 0.01,
+      "gpm": 42,
+      "demographics": {
+        "major_gender": "FEMALE",
+        "gender_pct": 63.58,
+        "age_ranges": [
+          "55+"
+        ]
+      }
+    },
+    "scores": {
+      "semantic_score": 0.5839021831314167,
+      "projected_score": 85.66,
+      "final_score": 0.7155809824091376
+    }
+  },
+  {
+    "username": "garage_org_hal",
+    "bio": "Garage organization systems, wall storage solutions, and workshop layout planning for optimal space utilization.",
+    "content_style_tags": [
+      "Tools & Hardware",
+      "Home"
+    ],
+    "projected_score": 75.57,
+    "metrics": {
+      "follower_count": 236829,
+      "total_gmv_30d": 7616,
+      "avg_views_30d": 791397,
+      "engagement_rate": 0.09,
+      "gpm": 13,
+      "demographics": {
+        "major_gender": "FEMALE",
+        "gender_pct": 56.23,
+        "age_ranges": [
+          "18-24",
+          "25-34"
+        ]
+      }
+    },
+    "scores": {
+      "semantic_score": 0.5691204877125745,
+      "projected_score": 75.57,
+      "final_score": 0.7001917194706584
+    }
+  },
+  {
+    "username": "gaming_phones_rio",
+    "bio": "Mobile gaming hardware, controllers, and gaming phone reviews. Competitive mobile gaming takes the right gear.",
+    "content_style_tags": [
+      "Phones & Electronics"
+    ],
+    "projected_score": 87.03,
+    "metrics": {
+      "follower_count": 886022,
+      "total_gmv_30d": 33706,
+      "avg_views_30d": 493786,
+      "engagement_rate": 0.08,
+      "gpm": 33,
+      "demographics": {
+        "major_gender": "FEMALE",
+        "gender_pct": 79.98,
+        "age_ranges": [
+          "18-24",
+          "45-54"
+        ]
+      }
+    },
+    "scores": {
+      "semantic_score": 0.6163607931837388,
+      "projected_score": 87.03,
+      "final_score": 0.6890248569326826
+    }
+  },
+  {
+    "username": "repair_tech_tommy",
+    "bio": "DIY phone and laptop repair tutorials. Screen replacements, battery swaps, and fixing devices instead of replacing them.",
+    "content_style_tags": [
+      "Phones & Electronics"
+    ],
+    "projected_score": 83.9,
+    "metrics": {
+      "follower_count": 288797,
+      "total_gmv_30d": 38277,
+      "avg_views_30d": 1846491,
+      "engagement_rate": 0.01,
+      "gpm": 19,
+      "demographics": {
+        "major_gender": "FEMALE",
+        "gender_pct": 74.24,
+        "age_ranges": [
+          "18-24"
+        ]
+      }
+    },
+    "scores": {
+      "semantic_score": 0.6107985286629785,
+      "projected_score": 83.9,
+      "final_score": 0.6834843378983405
+    }
+  }
+]

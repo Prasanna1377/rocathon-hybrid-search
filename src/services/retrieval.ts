@@ -1,11 +1,7 @@
 import { pool } from "../db/client.js";
-import { embedText } from "./embed.js";
+import { embedText, formatVector } from "./embed.js";
 
-function formatVector(embedding: number[]): string {
-  return `[${embedding.join(",")}]`;
-}
-
-export async function retrieveTopCreators(query: string, limit = 50) {
+export async function retrieveTopCreators(query: string, limit = 75) {
   const queryEmbedding = await embedText(query);
 
   const result = await pool.query(

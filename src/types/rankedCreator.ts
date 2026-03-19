@@ -6,6 +6,7 @@ export interface RankedCreator {
   semantic_score: number;
   normalized_projected_score: number;
   brand_boost: number;
+  keyword_boost: number;
   category_penalty: number;
   final_score: number;
   matched_brand_tags: string[];
